@@ -1,4 +1,4 @@
-# Christmas Free
+
 
 A small festive single-page site with snowfall effect and simple navigation.
 
